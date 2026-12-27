@@ -1,0 +1,30 @@
+# macOS
+.DS_Store
+._*
+*.xcuserstate
+
+# Build
+/build/
+/dist/
+/target/
+/core/target/
+*.app/
+
+# Game files
+**/Data/
+**/Components/
+*.jar
+*.jar.disabled
+
+# Archives and logs
+*.zip
+*.log
+*.jsonl
+*.dat
+
+# Credentials
+.env*
+*.pem
+*.p12
+*.key
+*.mobileprovision
